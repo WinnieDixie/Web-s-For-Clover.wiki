@@ -2,10 +2,10 @@ Welcome to the Web-s-For-Clover wiki!
 # The files
 * index.html
 * clover.html
-*Articlas.html
-*images.html
-*Web Music Folder
--Audiorezout-Elzi
+* Articlas.html
+* images.html
+* Web Music Folder
+* Audiorezout-Elzi
 ## index.html
 First page I made. It was used for Nav and search bar creation. Research font placement. I concreted mostly on background images and links. Lists and boxes were mainly used here. Last part is testing different inputs and spreadsheets. Footer is not working currently.
 ## clover.html
